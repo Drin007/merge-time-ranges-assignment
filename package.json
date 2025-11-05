@@ -1,0 +1,12 @@
+{
+  "name": "merge-time-ranges",
+  "version": "1.0.0",
+  "description": "Merges discontinuous time ranges within a given threshold into sorted, non-overlapping intervals.",
+  "type": "commonjs",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Tushar Mehra",
+  "license": "MIT"
+}
